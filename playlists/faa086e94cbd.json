@@ -230,12 +230,6 @@
    "album": "El Mal Querer"
   },
   {
-   "id": "nlEPSY6qA28",
-   "title": "QUE NO SALGA LA LUNA (Cap.2: Boda)",
-   "artist": "ROSALÍA",
-   "album": "El Mal Querer"
-  },
-  {
    "id": "isfVUG54CLc",
    "title": "PIENSO EN TU MIRÁ (Cap.3: Celos)",
    "artist": "ROSALÍA",
@@ -272,12 +266,6 @@
    "album": "El Mal Querer"
   },
   {
-   "id": "D3CZ0huqnSE",
-   "title": "NANA (Cap.9: Concepción)",
-   "artist": "ROSALÍA",
-   "album": "El Mal Querer"
-  },
-  {
    "id": "dHXSUAjjWOM",
    "title": "MALDICIÓN (Cap.10: Cordura)",
    "artist": "ROSALÍA",
@@ -296,7 +284,7 @@
    "album": "Shaky Shaky"
   }
  ],
- "count": 48,
+ "count": 46,
  "at": "2026-10-27T17:11:22.206Z",
- "updated": "2026-10-27T18:01:48.460Z"
+ "updated": "2026-12-05T22:23:30.251Z"
 }
