@@ -15,7 +15,7 @@
    "title": "Clouds",
    "artist": "Bruce Kaphan",
    "album": "Slider (2022 Remaster)",
-   "plays": 5,
+   "plays": 6,
    "listeners": 2
   },
   {
@@ -42,24 +42,24 @@
    "title": "Save Point",
    "artist": "Lotus El",
    "album": "Rain Cloud Coda",
-   "plays": 3,
+   "plays": 4,
    "listeners": 2
   },
   {
    "rank": 6,
-   "id": "b-PsECzGKak",
-   "title": "Good Police",
-   "artist": "Shakey Graves",
-   "album": "Shakey Graves And The Horse He Rode In On (Nobody's Fool & The Donor Blues EP)",
-   "plays": 2,
-   "listeners": 2
-  },
-  {
-   "rank": 7,
    "id": "Kl8jfX7J7rg",
    "title": "Homage (Pour La Grande Fromage)",
    "artist": "Bruce Kaphan",
    "album": "Slider (2022 Remaster)",
+   "plays": 3,
+   "listeners": 2
+  },
+  {
+   "rank": 7,
+   "id": "b-PsECzGKak",
+   "title": "Good Police",
+   "artist": "Shakey Graves",
+   "album": "Shakey Graves And The Horse He Rode In On (Nobody's Fool & The Donor Blues EP)",
    "plays": 2,
    "listeners": 2
   },
@@ -299,6 +299,15 @@
   },
   {
    "rank": 34,
+   "id": "eGuVONdX-uo",
+   "title": "DI MI NOMBRE (Cap.8: Éxtasis)",
+   "artist": "ROSALÍA",
+   "album": "El Mal Querer",
+   "plays": 3,
+   "listeners": 1
+  },
+  {
+   "rank": 35,
    "id": "diYbM8F4gs0",
    "title": "Edge Reggae",
    "artist": "New Reggae Radio",
@@ -307,7 +316,7 @@
    "listeners": 1
   },
   {
-   "rank": 35,
+   "rank": 36,
    "id": "3-qYhXQuW6A",
    "title": "Reggae Riddim Instrumental Beat Protoje type beat - Maroon Riddimz x Sinky Beatz \"Barefoot Riddim\"",
    "artist": "Sinky Beatz",
@@ -316,7 +325,7 @@
    "listeners": 1
   },
   {
-   "rank": 36,
+   "rank": 37,
    "id": "sb1Majh46sw",
    "title": "Warm Breeze (Chill Reggae)",
    "artist": "EchoCloud",
@@ -325,7 +334,7 @@
    "listeners": 1
   },
   {
-   "rank": 37,
+   "rank": 38,
    "id": "4_elIOx0Q5w",
    "title": "No Answer",
    "artist": "Ikebe Shakedown",
@@ -334,7 +343,7 @@
    "listeners": 1
   },
   {
-   "rank": 38,
+   "rank": 39,
    "id": "ZUjNSHq8aiU",
    "title": "MYSTIC MOODS Cosmic Sea 70s Space",
    "artist": "funkgetier",
@@ -343,7 +352,7 @@
    "listeners": 1
   },
   {
-   "rank": 39,
+   "rank": 40,
    "id": "8HyKty-1Ud0",
    "title": "The Qualitons - Plutonium",
    "artist": "tuberider1976",
@@ -352,7 +361,7 @@
    "listeners": 1
   },
   {
-   "rank": 40,
+   "rank": 41,
    "id": "MQcF8LKSLpc",
    "title": "It Ain't Fair, But It's Fun",
    "artist": "The Fabulous Originals",
@@ -361,286 +370,7 @@
    "listeners": 1
   },
   {
-   "rank": 41,
-   "id": "-dZQgvRMFIA",
-   "title": "Canto De Ossanha",
-   "artist": "Jurassic 5",
-   "album": "Feedback",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
    "rank": 42,
-   "id": "n5h0NaZWjyw",
-   "title": "Motion Movement",
-   "artist": "Blue Scholars",
-   "album": "Blue Scholars",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 43,
-   "id": "48ydDUQ16RE",
-   "title": "Unforgettable (feat. Swae Lee)",
-   "artist": "French Montana",
-   "album": "Jungle Rules",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 44,
-   "id": "Lm0UNtWPqfs",
-   "title": "Season 2 Episode 3",
-   "artist": "Glass Animals",
-   "album": "How To Be A Human Being",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 45,
-   "id": "fT7zAXuA4Us",
-   "title": "Superstylin'",
-   "artist": "Groove Armada",
-   "album": "",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 46,
-   "id": "7SX9SK63jnA",
-   "title": "The Joker",
-   "artist": "Fatboy Slim",
-   "album": "Palookaville",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 47,
-   "id": "kxSwhs0ptAg",
-   "title": "Sunday Vibes",
-   "artist": "Masego & Medasin",
-   "album": "The Pink Polo EP",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 48,
-   "id": "lgNlFmsn4c8",
-   "title": "Escape From LA",
-   "artist": "The Weeknd",
-   "album": "After Hours",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 49,
-   "id": "4wRzC9vAcfs",
-   "title": "Touchy Feely",
-   "artist": "Ro James",
-   "album": "Touchy Feely",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 50,
-   "id": "udzNSJVs4nM",
-   "title": "Fuck Around",
-   "artist": "Tink",
-   "album": "Fuck Around",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 51,
-   "id": "RTRxnD2sTnM",
-   "title": "The Take (feat. Chris Brown)",
-   "artist": "Tory Lanez",
-   "album": "Chixtape 5",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 52,
-   "id": "QMP-o8WXSPM",
-   "title": "Love On The Brain",
-   "artist": "Rihanna",
-   "album": "ANTI",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 53,
-   "id": "C7797uQwUG4",
-   "title": "The Greatest Show On Earth",
-   "artist": "U2",
-   "album": "",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 54,
-   "id": "xwwY0Qs79ak",
-   "title": "Sideways",
-   "artist": "Citizen Cope",
-   "album": "The Clarence Greenwood Recordings",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 55,
-   "id": "znB6GDpRaAI",
-   "title": "Assassin",
-   "artist": "The Fearless Flyers",
-   "album": "Tailwinds",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 56,
-   "id": "nWs9Hoh2ECg",
-   "title": "High Desert",
-   "artist": "Bruce Kaphan",
-   "album": "Slider (2022 Remaster)",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 57,
-   "id": "FjutynER6ZQ",
-   "title": "IV. Love",
-   "artist": "Owen Thiele x Zack Sekoff",
-   "album": "Without",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 58,
-   "id": "-5y_Q6Z_qUw",
-   "title": "Hang High",
-   "artist": "Dirty Art Club",
-   "album": "Mystic Drive-Thru",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 59,
-   "id": "KtyAyXHcq8g",
-   "title": "Clouds",
-   "artist": "Bruce Kaphan",
-   "album": "Slider- Ambient Excursions for Pedal Steel Guitar",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 60,
-   "id": "tcm1A-OT8hQ",
-   "title": "Precious Time",
-   "artist": "Tommy Emmanuel",
-   "album": "Determination",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 61,
-   "id": "ghmguXs8g6o",
-   "title": "Wild Spirit",
-   "artist": "Lowtone Music",
-   "album": "Wild Spirit",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 62,
-   "id": "ukxqiZHIyQA",
-   "title": "Jacaranda",
-   "artist": "Blind Pilot",
-   "album": "In the Shadow of the Holy Mountain",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 63,
-   "id": "H7sqGld0yBA",
-   "title": "Peace Blossom Boogy",
-   "artist": "Babe Rainbow",
-   "album": "Peace Blossom Boogy",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 64,
-   "id": "BSVKyjlVgfQ",
-   "title": "Johny Says Stay Cool",
-   "artist": "Babe Rainbow",
-   "album": "Johny Says Stay Cool",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 65,
-   "id": "jgL4JrF8xLA",
-   "title": "Anenome",
-   "artist": "The Brian Jonestown Massacre",
-   "album": "Their Satanic Majesties' Second Request",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 66,
-   "id": "UAYImHvlrFI",
-   "title": "Don't Stop (2004 Remaster)",
-   "artist": "Fleetwood Mac",
-   "album": "Rumours (Super Deluxe)",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 67,
-   "id": "anQd-0HidUs",
-   "title": "Don't Stop",
-   "artist": "Fleetwood Mac",
-   "album": "",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 68,
-   "id": "2bIVejW5AvI",
-   "title": "Jerusalem",
-   "artist": "Matisyahu",
-   "album": "Youth",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 69,
-   "id": "PPP8aw82PHk",
-   "title": "Ruby My Dear",
-   "artist": "Thelonious Monk Trio",
-   "album": "Straight No Chaser",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 70,
-   "id": "72udXsmd0e8",
-   "title": "Sunshine",
-   "artist": "Cleo Sol",
-   "album": "Mother",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 71,
-   "id": "dElRVQFqj-k",
-   "title": "Marry You",
-   "artist": "Bruno Mars",
-   "album": "Doo-Wops & Hooligans",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 72,
    "id": "FQRTpN_UuFs",
    "title": "A Hazy Shade of Winter",
    "artist": "Simon & Garfunkel",
@@ -649,7 +379,7 @@
    "listeners": 1
   },
   {
-   "rank": 73,
+   "rank": 43,
    "id": "B2kWufDC3Bc",
    "title": "Electric Relaxation",
    "artist": "A Tribe Called Quest",
@@ -658,7 +388,7 @@
    "listeners": 1
   },
   {
-   "rank": 74,
+   "rank": 44,
    "id": "755eNcwjpMU",
    "title": "Step Into Christmas (Remastered 1995)",
    "artist": "Elton John",
@@ -667,7 +397,331 @@
    "listeners": 1
   },
   {
+   "rank": 45,
+   "id": "YeS3PDfUeqM",
+   "title": "just forget",
+   "artist": "FORCE OF NATURE",
+   "album": "samurai champloo music record impression",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 46,
+   "id": "-dZQgvRMFIA",
+   "title": "Canto De Ossanha",
+   "artist": "Jurassic 5",
+   "album": "Feedback",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 47,
+   "id": "n5h0NaZWjyw",
+   "title": "Motion Movement",
+   "artist": "Blue Scholars",
+   "album": "Blue Scholars",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 48,
+   "id": "48ydDUQ16RE",
+   "title": "Unforgettable (feat. Swae Lee)",
+   "artist": "French Montana",
+   "album": "Jungle Rules",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 49,
+   "id": "Lm0UNtWPqfs",
+   "title": "Season 2 Episode 3",
+   "artist": "Glass Animals",
+   "album": "How To Be A Human Being",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 50,
+   "id": "fT7zAXuA4Us",
+   "title": "Superstylin'",
+   "artist": "Groove Armada",
+   "album": "",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 51,
+   "id": "7SX9SK63jnA",
+   "title": "The Joker",
+   "artist": "Fatboy Slim",
+   "album": "Palookaville",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 52,
+   "id": "kxSwhs0ptAg",
+   "title": "Sunday Vibes",
+   "artist": "Masego & Medasin",
+   "album": "The Pink Polo EP",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 53,
+   "id": "lgNlFmsn4c8",
+   "title": "Escape From LA",
+   "artist": "The Weeknd",
+   "album": "After Hours",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 54,
+   "id": "4wRzC9vAcfs",
+   "title": "Touchy Feely",
+   "artist": "Ro James",
+   "album": "Touchy Feely",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 55,
+   "id": "udzNSJVs4nM",
+   "title": "Fuck Around",
+   "artist": "Tink",
+   "album": "Fuck Around",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 56,
+   "id": "RTRxnD2sTnM",
+   "title": "The Take (feat. Chris Brown)",
+   "artist": "Tory Lanez",
+   "album": "Chixtape 5",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 57,
+   "id": "QMP-o8WXSPM",
+   "title": "Love On The Brain",
+   "artist": "Rihanna",
+   "album": "ANTI",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 58,
+   "id": "C7797uQwUG4",
+   "title": "The Greatest Show On Earth",
+   "artist": "U2",
+   "album": "",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 59,
+   "id": "xwwY0Qs79ak",
+   "title": "Sideways",
+   "artist": "Citizen Cope",
+   "album": "The Clarence Greenwood Recordings",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 60,
+   "id": "znB6GDpRaAI",
+   "title": "Assassin",
+   "artist": "The Fearless Flyers",
+   "album": "Tailwinds",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 61,
+   "id": "nWs9Hoh2ECg",
+   "title": "High Desert",
+   "artist": "Bruce Kaphan",
+   "album": "Slider (2022 Remaster)",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 62,
+   "id": "FjutynER6ZQ",
+   "title": "IV. Love",
+   "artist": "Owen Thiele x Zack Sekoff",
+   "album": "Without",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 63,
+   "id": "-5y_Q6Z_qUw",
+   "title": "Hang High",
+   "artist": "Dirty Art Club",
+   "album": "Mystic Drive-Thru",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 64,
+   "id": "KtyAyXHcq8g",
+   "title": "Clouds",
+   "artist": "Bruce Kaphan",
+   "album": "Slider- Ambient Excursions for Pedal Steel Guitar",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 65,
+   "id": "YCQXNWdAsJ8",
+   "title": "Sincerely Yours, The D.A.C.",
+   "artist": "Dirty Art Club",
+   "album": "Heavy Starch",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 66,
+   "id": "tcm1A-OT8hQ",
+   "title": "Precious Time",
+   "artist": "Tommy Emmanuel",
+   "album": "Determination",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 67,
+   "id": "ghmguXs8g6o",
+   "title": "Wild Spirit",
+   "artist": "Lowtone Music",
+   "album": "Wild Spirit",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 68,
+   "id": "ukxqiZHIyQA",
+   "title": "Jacaranda",
+   "artist": "Blind Pilot",
+   "album": "In the Shadow of the Holy Mountain",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 69,
+   "id": "H7sqGld0yBA",
+   "title": "Peace Blossom Boogy",
+   "artist": "Babe Rainbow",
+   "album": "Peace Blossom Boogy",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 70,
+   "id": "BSVKyjlVgfQ",
+   "title": "Johny Says Stay Cool",
+   "artist": "Babe Rainbow",
+   "album": "Johny Says Stay Cool",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 71,
+   "id": "jgL4JrF8xLA",
+   "title": "Anenome",
+   "artist": "The Brian Jonestown Massacre",
+   "album": "Their Satanic Majesties' Second Request",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 72,
+   "id": "UAYImHvlrFI",
+   "title": "Don't Stop (2004 Remaster)",
+   "artist": "Fleetwood Mac",
+   "album": "Rumours (Super Deluxe)",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 73,
+   "id": "anQd-0HidUs",
+   "title": "Don't Stop",
+   "artist": "Fleetwood Mac",
+   "album": "",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 74,
+   "id": "2bIVejW5AvI",
+   "title": "Jerusalem",
+   "artist": "Matisyahu",
+   "album": "Youth",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
    "rank": 75,
+   "id": "dh6dofljCDU",
+   "title": "Bawo Wam (feat. Spoek Mathambo)",
+   "artist": "Bongeziwe Mabandla",
+   "album": "Mangaliso",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 76,
+   "id": "PPP8aw82PHk",
+   "title": "Ruby My Dear",
+   "artist": "Thelonious Monk Trio",
+   "album": "Straight No Chaser",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 77,
+   "id": "fKEe4NNy6lE",
+   "title": "Portofino 1",
+   "artist": "Raymond Scott",
+   "album": "Manhattan Research, Inc.",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 78,
+   "id": "72udXsmd0e8",
+   "title": "Sunshine",
+   "artist": "Cleo Sol",
+   "album": "Mother",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 79,
+   "id": "dElRVQFqj-k",
+   "title": "Marry You",
+   "artist": "Bruno Mars",
+   "album": "Doo-Wops & Hooligans",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 80,
+   "id": "04WVd7qyRso",
+   "title": "Too Close",
+   "artist": "LaVern Baker",
+   "album": "Precious Memories: LaVern Baker Sings Gospel",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 81,
    "id": "mYwGIl1qCUY",
    "title": "Beautiful",
    "artist": "Reggae Summer, Mellow Reggae & Reggae",
@@ -676,7 +730,7 @@
    "listeners": 1
   },
   {
-   "rank": 76,
+   "rank": 82,
    "id": "tm31hmyIu-I",
    "title": "Supercluster (Instrumental)",
    "artist": "2026",
@@ -685,7 +739,7 @@
    "listeners": 1
   },
   {
-   "rank": 77,
+   "rank": 83,
    "id": "YRdoh_ECWTE",
    "title": "Out of this World (Instrumental)",
    "artist": "2026",
@@ -694,7 +748,7 @@
    "listeners": 1
   },
   {
-   "rank": 78,
+   "rank": 84,
    "id": "oS3SzbAsI7w",
    "title": "Nebula Riddim",
    "artist": "Sinky Beatz",
@@ -703,7 +757,7 @@
    "listeners": 1
   },
   {
-   "rank": 79,
+   "rank": 85,
    "id": "dfqaqNzdkYc",
    "title": "Reagge Roots Instrumental 2018 - \"Hypocritical wars\" New roots and culture DUB",
    "artist": "Sinky Beatz",
@@ -712,7 +766,7 @@
    "listeners": 1
   },
   {
-   "rank": 80,
+   "rank": 86,
    "id": "IX-Xl3Z4FgQ",
    "title": "Africa Works Riddim",
    "artist": "Sinky Beatz",
@@ -721,7 +775,7 @@
    "listeners": 1
   },
   {
-   "rank": 81,
+   "rank": 87,
    "id": "6qQOJDfipwc",
    "title": "Crucial Times Riddim",
    "artist": "Sinky Beatz",
@@ -730,7 +784,7 @@
    "listeners": 1
   },
   {
-   "rank": 82,
+   "rank": 88,
    "id": "q9p09Lm1w5g",
    "title": "Nyabinghi Riddim",
    "artist": "Sinky Beatz",
@@ -739,7 +793,7 @@
    "listeners": 1
   },
   {
-   "rank": 83,
+   "rank": 89,
    "id": "Nl921MZGPac",
    "title": "Reggae Inside",
    "artist": "New Reggae Radio",
@@ -748,7 +802,7 @@
    "listeners": 1
   },
   {
-   "rank": 84,
+   "rank": 90,
    "id": "C9cijmZTlLM",
    "title": "Bigger Road Riddim",
    "artist": "Sinky Beatz",
@@ -757,7 +811,7 @@
    "listeners": 1
   },
   {
-   "rank": 85,
+   "rank": 91,
    "id": "_8W1_Zg6Jl4",
    "title": "SOUL MACHINE-Bag Of Goodies",
    "artist": "GStrongRAW",
@@ -766,7 +820,7 @@
    "listeners": 1
   },
   {
-   "rank": 86,
+   "rank": 92,
    "id": "w_a5mRbwr-o",
    "title": "Sicily' Box (feat. Rocco Palladino)",
    "artist": "Venna, Yussef Dayes & Marco Bernardis",
@@ -775,7 +829,7 @@
    "listeners": 1
   },
   {
-   "rank": 87,
+   "rank": 93,
    "id": "Lg6Q6xENbtQ",
    "title": "Burnt Toast",
    "artist": "Dualizm",
@@ -784,7 +838,7 @@
    "listeners": 1
   },
   {
-   "rank": 88,
+   "rank": 94,
    "id": "PZGF6pGUZfQ",
    "title": "Hippy Skippy Moon Strut",
    "artist": "The Mighty Show Stoppers",
@@ -793,7 +847,7 @@
    "listeners": 1
   },
   {
-   "rank": 89,
+   "rank": 95,
    "id": "d0hROwNg2ag",
    "title": "Vague Memories",
    "artist": "Instrumental Rap Hip Hop, Lo-Fi Beats & Lofi Hip-Hop Beats",
@@ -802,7 +856,7 @@
    "listeners": 1
   },
   {
-   "rank": 90,
+   "rank": 96,
    "id": "3O1vT_rbui0",
    "title": "Circles",
    "artist": "Ihaksi",
@@ -811,7 +865,7 @@
    "listeners": 1
   },
   {
-   "rank": 91,
+   "rank": 97,
    "id": "cWm0VQtmxVc",
    "title": "Ice Cream",
    "artist": "Ihaksi",
@@ -820,7 +874,7 @@
    "listeners": 1
   },
   {
-   "rank": 92,
+   "rank": 98,
    "id": "4OP3tPnryZ0",
    "title": "The Next Message",
    "artist": "The Mighty Mocambos",
@@ -829,7 +883,7 @@
    "listeners": 1
   },
   {
-   "rank": 93,
+   "rank": 99,
    "id": "PmsW2yETOwM",
    "title": "BOYS IN THE BAND Sumpin Heavy 70s Funk Instr.",
    "artist": "funkgetier",
@@ -838,65 +892,11 @@
    "listeners": 1
   },
   {
-   "rank": 94,
+   "rank": 100,
    "id": "G-iLcvaHXxQ",
    "title": "DJ Premier - Classic (instrumental)",
    "artist": "WildStyle32",
    "album": "",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 95,
-   "id": "DthU51ReHh0",
-   "title": "Vintage",
-   "artist": "Ihaksi",
-   "album": "Pink",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 96,
-   "id": "uQaS9kJc-O4",
-   "title": "Outa-Space",
-   "artist": "Billy Preston",
-   "album": "I Wrote A Simple Song",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 97,
-   "id": "UZHkAO6Zn_c",
-   "title": "My Hood",
-   "artist": "Ihaksi",
-   "album": "Btch Please",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 98,
-   "id": "rwU7SSmtqcw",
-   "title": "Ghetto St. U.S.A. (Instrumental)",
-   "artist": "Rudy Ray Moore",
-   "album": "Petey Wheatstraw- The Devil's Son In Law",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 99,
-   "id": "FtG8KIe-i-w",
-   "title": "Bend",
-   "artist": "Ihaksi",
-   "album": "Diamond Sky",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 100,
-   "id": "YgVpWw3QQ4s",
-   "title": "Gloomy",
-   "artist": "Ihaksi",
-   "album": "Fling",
    "plays": 1,
    "listeners": 1
   }
@@ -905,7 +905,7 @@
   {
    "rank": 1,
    "artist": "Bruce Kaphan",
-   "plays": 11,
+   "plays": 13,
    "listeners": 2
   },
   {
@@ -941,7 +941,7 @@
   {
    "rank": 7,
    "artist": "Lotus El",
-   "plays": 3,
+   "plays": 4,
    "listeners": 2
   },
   {
@@ -988,517 +988,517 @@
   },
   {
    "rank": 15,
+   "artist": "ROSALÍA",
+   "plays": 7,
+   "listeners": 1
+  },
+  {
+   "rank": 16,
    "artist": "Squarepusher",
    "plays": 6,
    "listeners": 1
   },
   {
-   "rank": 16,
+   "rank": 17,
    "artist": "Lizzo",
    "plays": 6,
    "listeners": 1
   },
   {
-   "rank": 17,
+   "rank": 18,
    "artist": "The Blow",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 18,
+   "rank": 19,
    "artist": "Sway Clarke II",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 19,
+   "rank": 20,
    "artist": "Massive Attack",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 20,
+   "rank": 21,
    "artist": "Mark Ronson",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 21,
+   "rank": 22,
    "artist": "Dub Warrior, Reggae Beats Instrumentals & Zion Frequency",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 22,
+   "rank": 23,
    "artist": "funkgetier",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 23,
-   "artist": "Cardi B & Bruno Mars",
-   "plays": 4,
-   "listeners": 1
-  },
-  {
    "rank": 24,
-   "artist": "Anderson .Paak",
+   "artist": "Lee Fields & The Expressions",
    "plays": 4,
    "listeners": 1
   },
   {
    "rank": 25,
-   "artist": "Queen",
+   "artist": "Cardi B & Bruno Mars",
    "plays": 4,
    "listeners": 1
   },
   {
    "rank": 26,
+   "artist": "Anderson .Paak",
+   "plays": 4,
+   "listeners": 1
+  },
+  {
+   "rank": 27,
+   "artist": "Dirty Art Club",
+   "plays": 4,
+   "listeners": 1
+  },
+  {
+   "rank": 28,
+   "artist": "Queen",
+   "plays": 4,
+   "listeners": 1
+  },
+  {
+   "rank": 29,
    "artist": "New Reggae Radio",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 27,
+   "rank": 30,
    "artist": "LTJ Xperience",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 28,
+   "rank": 31,
    "artist": "The California Honeydrops",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 29,
+   "rank": 32,
    "artist": "Vitalic",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 30,
+   "rank": 33,
    "artist": "dvsn",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 31,
+   "rank": 34,
    "artist": "Jamiroquai",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 32,
+   "rank": 35,
    "artist": "Scary Pockets & Larry Goldings",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 33,
+   "rank": 36,
    "artist": "Poison",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 34,
+   "rank": 37,
    "artist": "Pharrell Williams",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 35,
+   "rank": 38,
    "artist": "Rhye",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 36,
+   "rank": 39,
    "artist": "Khalid",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 37,
+   "rank": 40,
    "artist": "Mary J. Blige",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 38,
+   "rank": 41,
    "artist": "Tory Lanez",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 39,
+   "rank": 42,
    "artist": "Victoria Monét",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 40,
+   "rank": 43,
    "artist": "The Fearless Flyers",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 41,
+   "rank": 44,
    "artist": "Owen Thiele x Zack Sekoff",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 42,
-   "artist": "Dirty Art Club",
-   "plays": 3,
-   "listeners": 1
-  },
-  {
-   "rank": 43,
+   "rank": 45,
    "artist": "Chet Atkins",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 44,
+   "rank": 46,
    "artist": "King Gizzard & The Lizard Wizard",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 45,
+   "rank": 47,
    "artist": "Kool & The Gang",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 46,
+   "rank": 48,
    "artist": "Cleo Sol",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 47,
+   "rank": 49,
    "artist": "SiR",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 48,
+   "rank": 50,
    "artist": "2026",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 49,
+   "rank": 51,
    "artist": "EchoCloud",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 50,
+   "rank": 52,
    "artist": "Ikebe Shakedown",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 51,
+   "rank": 53,
    "artist": "tuberider1976",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 52,
+   "rank": 54,
    "artist": "The Fabulous Originals",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 53,
-   "artist": "L'Impératrice",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 54,
-   "artist": "Jurassic 5",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
    "rank": 55,
-   "artist": "Blue Scholars",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 56,
-   "artist": "French Montana",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 57,
-   "artist": "Harry Styles",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 58,
-   "artist": "Glass Animals",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 59,
-   "artist": "Fruit Bats",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 60,
-   "artist": "Hot Chip",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 61,
-   "artist": "Groove Armada",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 62,
-   "artist": "Fatboy Slim",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 63,
-   "artist": "Big Country",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 64,
-   "artist": "Masego & Medasin",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 65,
-   "artist": "The Weeknd",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 66,
-   "artist": "Ro James",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 67,
-   "artist": "Tink",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 68,
-   "artist": "Rihanna",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 69,
-   "artist": "Leo's Sunshipp",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 70,
-   "artist": "Olivia Dean",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 71,
-   "artist": "Citizen Cope",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 72,
-   "artist": "Hailey Niswanger",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 73,
-   "artist": "Madonna",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 74,
-   "artist": "Lowtone Music",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 75,
-   "artist": "The Brian Jonestown Massacre",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 76,
-   "artist": "Matisyahu",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 77,
-   "artist": "Thelonious Monk Trio",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 78,
-   "artist": "George Harrison",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 79,
    "artist": "Simon & Garfunkel",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 80,
+   "rank": 56,
    "artist": "A Tribe Called Quest",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 81,
+   "rank": 57,
    "artist": "Elton John",
    "plays": 2,
    "listeners": 1
   },
   {
+   "rank": 58,
+   "artist": "FORCE OF NATURE",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 59,
+   "artist": "L'Impératrice",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 60,
+   "artist": "Jurassic 5",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 61,
+   "artist": "Blue Scholars",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 62,
+   "artist": "French Montana",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 63,
+   "artist": "Harry Styles",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 64,
+   "artist": "Glass Animals",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 65,
+   "artist": "Fruit Bats",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 66,
+   "artist": "Goldfrapp",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 67,
+   "artist": "Hot Chip",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 68,
+   "artist": "Groove Armada",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 69,
+   "artist": "Fatboy Slim",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 70,
+   "artist": "Big Country",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 71,
+   "artist": "Masego & Medasin",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 72,
+   "artist": "The Weeknd",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 73,
+   "artist": "Ro James",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 74,
+   "artist": "Tink",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 75,
+   "artist": "Rihanna",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 76,
+   "artist": "Leo's Sunshipp",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 77,
+   "artist": "Olivia Dean",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 78,
+   "artist": "Citizen Cope",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 79,
+   "artist": "Hailey Niswanger",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 80,
+   "artist": "Madonna",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 81,
+   "artist": "Lowtone Music",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
    "rank": 82,
+   "artist": "The Brian Jonestown Massacre",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 83,
+   "artist": "Matisyahu",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 84,
+   "artist": "Bongeziwe Mabandla",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 85,
+   "artist": "Thelonious Monk Trio",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 86,
+   "artist": "Raymond Scott",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 87,
+   "artist": "George Harrison",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 88,
+   "artist": "LaVern Baker",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 89,
+   "artist": "Dyke & The Blazers",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 90,
    "artist": "Reggae Summer, Mellow Reggae & Reggae",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 83,
+   "rank": 91,
    "artist": "GStrongRAW",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 84,
+   "rank": 92,
    "artist": "Venna, Yussef Dayes & Marco Bernardis",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 85,
+   "rank": 93,
    "artist": "Dualizm",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 86,
+   "rank": 94,
    "artist": "The Mighty Show Stoppers",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 87,
+   "rank": 95,
    "artist": "Instrumental Rap Hip Hop, Lo-Fi Beats & Lofi Hip-Hop Beats",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 88,
+   "rank": 96,
    "artist": "The Mighty Mocambos",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 89,
+   "rank": 97,
    "artist": "WildStyle32",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 90,
+   "rank": 98,
    "artist": "Billy Preston",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 91,
+   "rank": 99,
    "artist": "Rudy Ray Moore",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 92,
-   "artist": "Bunky Green",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 93,
-   "artist": "Big Boss Man",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 94,
-   "artist": "damaa.beats",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 95,
-   "artist": "MrHotpantsImComin",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 96,
-   "artist": "The Shaolin Afronauts",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 97,
-   "artist": "paris91",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 98,
-   "artist": "Photogenic 100mm",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 99,
-   "artist": "Incredible Bongo Band",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
    "rank": 100,
-   "artist": "Isaac Hayes",
+   "artist": "Bunky Green",
    "plays": 1,
    "listeners": 1
   }
@@ -1508,7 +1508,7 @@
    "rank": 1,
    "album": "Slider (2022 Remaster)",
    "artist": "Bruce Kaphan",
-   "plays": 9,
+   "plays": 11,
    "listeners": 2
   },
   {
@@ -1534,16 +1534,16 @@
   },
   {
    "rank": 5,
-   "album": "Shakey Graves And The Horse He Rode In On (Nobody's Fool & The Donor Blues EP)",
-   "artist": "Shakey Graves",
+   "album": "Rain Cloud Coda",
+   "artist": "Lotus El",
    "plays": 4,
    "listeners": 2
   },
   {
    "rank": 6,
-   "album": "Rain Cloud Coda",
-   "artist": "Lotus El",
-   "plays": 3,
+   "album": "Shakey Graves And The Horse He Rode In On (Nobody's Fool & The Donor Blues EP)",
+   "artist": "Shakey Graves",
+   "plays": 4,
    "listeners": 2
   },
   {
@@ -1569,644 +1569,644 @@
   },
   {
    "rank": 10,
+   "album": "El Mal Querer",
+   "artist": "ROSALÍA",
+   "plays": 7,
+   "listeners": 1
+  },
+  {
+   "rank": 11,
    "album": "Truth Hurts",
    "artist": "Lizzo",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 11,
+   "rank": 12,
    "album": "Secret Garden",
    "artist": "Sway Clarke II",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 12,
+   "rank": 13,
    "album": "Mezzanine (Deluxe)",
    "artist": "Massive Attack",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 13,
+   "rank": 14,
    "album": "Uptown Special",
    "artist": "Mark Ronson",
    "plays": 5,
    "listeners": 1
   },
   {
-   "rank": 14,
+   "rank": 15,
    "album": "Island Reggae Instrumental",
    "artist": "Dub Warrior, Reggae Beats Instrumentals & Zion Frequency",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 15,
+   "rank": 16,
+   "album": "It Rains Love",
+   "artist": "Lee Fields & The Expressions",
+   "plays": 4,
+   "listeners": 1
+  },
+  {
+   "rank": 17,
    "album": "Please Me",
    "artist": "Cardi B & Bruno Mars",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 16,
+   "rank": 18,
    "album": "Malibu",
    "artist": "Anderson .Paak",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 17,
+   "rank": 19,
    "album": "Kammerkonzert",
    "artist": "Squarepusher",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 18,
+   "rank": 20,
    "album": "The Babe Rainbow",
    "artist": "Babe Rainbow",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 19,
+   "rank": 21,
    "album": "Queen II (2026 Mix)",
    "artist": "Queen",
    "plays": 4,
    "listeners": 1
   },
   {
-   "rank": 20,
+   "rank": 22,
    "album": "Dub Chill Reggae Instrumental",
    "artist": "New Reggae Radio",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 21,
+   "rank": 23,
    "album": "Beggar Groove",
    "artist": "LTJ Xperience",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 22,
+   "rank": 24,
    "album": "Honeydrops Live",
    "artist": "The California Honeydrops",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 23,
+   "rank": 25,
    "album": "No Fun",
    "artist": "Vitalic",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 24,
+   "rank": 26,
    "album": "A Muse In Her Feelings",
    "artist": "dvsn",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 25,
+   "rank": 27,
    "album": "Travelling Without Moving",
    "artist": "Jamiroquai",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 26,
+   "rank": 28,
    "album": "Scary Goldings",
    "artist": "Scary Pockets & Larry Goldings",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 27,
+   "rank": 29,
    "album": "Poison's Greatest Hits 1986-1996",
    "artist": "Poison",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 28,
+   "rank": 30,
    "album": "G I R L",
    "artist": "Pharrell Williams",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 29,
+   "rank": 31,
    "album": "Blood",
    "artist": "Rhye",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 30,
+   "rank": 32,
    "album": "Free Spirit",
    "artist": "Khalid",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 31,
+   "rank": 33,
    "album": "Conception - An Interpretation Of Stevie Wonder's Songs",
    "artist": "Mary J. Blige",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 32,
+   "rank": 34,
    "album": "Moment",
    "artist": "Victoria Monét",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 33,
+   "rank": 35,
    "album": "Without",
    "artist": "Owen Thiele x Zack Sekoff",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 34,
+   "rank": 36,
    "album": "The Day Finger Pickers Took Over The World",
    "artist": "Chet Atkins",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 35,
+   "rank": 37,
    "album": "Living In The Light",
    "artist": "Tommy Emmanuel",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 36,
+   "rank": 38,
    "album": "I'm In Your Mind Fuzz",
    "artist": "King Gizzard & The Lizard Wizard",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 37,
+   "rank": 39,
    "album": "Light Of Worlds",
    "artist": "Kool & The Gang",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 38,
+   "rank": 40,
    "album": "Chasing Summer",
    "artist": "SiR",
    "plays": 3,
    "listeners": 1
   },
   {
-   "rank": 39,
+   "rank": 41,
    "album": "Soundtrack to the Universe Inside",
    "artist": "2026",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 40,
+   "rank": 42,
    "album": "Sinky Beatz Tuff Riddims, Vol. 1",
    "artist": "Sinky Beatz",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 41,
+   "rank": 43,
    "album": "Island Breeze Dub – Relaxing Reggae Instrumental Background Music",
    "artist": "EchoCloud",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 42,
+   "rank": 44,
    "album": "Hard Steppin'",
    "artist": "Ikebe Shakedown",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 43,
+   "rank": 45,
    "album": "Btch Please",
    "artist": "Ihaksi",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 44,
+   "rank": 46,
    "album": "Midwest Funk: Funk 45s from Tornado Alley",
    "artist": "The Fabulous Originals",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 45,
-   "album": "Roll The Bones X",
-   "artist": "Shakey Graves",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 46,
-   "album": "Hard Normal Daddy",
-   "artist": "Squarepusher",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
    "rank": 47,
-   "album": "Feedback",
-   "artist": "Jurassic 5",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 48,
-   "album": "Blue Scholars",
-   "artist": "Blue Scholars",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 49,
-   "album": "Jungle Rules",
-   "artist": "French Montana",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 50,
-   "album": "Fine Line",
-   "artist": "Harry Styles",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 51,
-   "album": "How To Be A Human Being",
-   "artist": "Glass Animals",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 52,
-   "album": "A Bath Full of Ecstasy (Remixes)",
-   "artist": "Hot Chip",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 53,
-   "album": "Palookaville",
-   "artist": "Fatboy Slim",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 54,
-   "album": "The Pink Polo EP",
-   "artist": "Masego & Medasin",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 55,
-   "album": "After Hours",
-   "artist": "The Weeknd",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 56,
-   "album": "Touchy Feely",
-   "artist": "Ro James",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 57,
-   "album": "Fuck Around",
-   "artist": "Tink",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 58,
-   "album": "Chixtape 5",
-   "artist": "Tory Lanez",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 59,
-   "album": "ANTI",
-   "artist": "Rihanna",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 60,
-   "album": "We Need Each Other",
-   "artist": "Leo's Sunshipp",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 61,
-   "album": "The Clarence Greenwood Recordings",
-   "artist": "Citizen Cope",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 62,
-   "album": "Tailwinds",
-   "artist": "The Fearless Flyers",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 63,
-   "album": "Songs Of Surrender",
-   "artist": "U2",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 64,
-   "album": "The Best Of 1980 - 1990",
-   "artist": "U2",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 65,
-   "album": "Mystic Drive-Thru",
-   "artist": "Dirty Art Club",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 66,
-   "album": "Slider- Ambient Excursions for Pedal Steel Guitar",
-   "artist": "Bruce Kaphan",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 67,
-   "album": "Determination",
-   "artist": "Tommy Emmanuel",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 68,
-   "album": "Wild Spirit",
-   "artist": "Lowtone Music",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 69,
-   "album": "Peace Blossom Boogy",
-   "artist": "Babe Rainbow",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 70,
-   "album": "Johny Says Stay Cool",
-   "artist": "Babe Rainbow",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 71,
-   "album": "Their Satanic Majesties' Second Request",
-   "artist": "The Brian Jonestown Massacre",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 72,
-   "album": "Rumours (Super Deluxe)",
-   "artist": "Fleetwood Mac",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 73,
-   "album": "Youth",
-   "artist": "Matisyahu",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 74,
-   "album": "Straight No Chaser",
-   "artist": "Thelonious Monk Trio",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 75,
-   "album": "Mother",
-   "artist": "Cleo Sol",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 76,
-   "album": "Cloud Nine",
-   "artist": "George Harrison",
-   "plays": 2,
-   "listeners": 1
-  },
-  {
-   "rank": 77,
    "album": "Bookends",
    "artist": "Simon & Garfunkel",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 78,
+   "rank": 48,
    "album": "Midnight Marauders",
    "artist": "A Tribe Called Quest",
    "plays": 2,
    "listeners": 1
   },
   {
-   "rank": 79,
+   "rank": 49,
    "album": "Goodbye Yellow Brick Road (40th Anniversary Celebration / Super Deluxe)",
    "artist": "Elton John",
    "plays": 2,
    "listeners": 1
   },
   {
+   "rank": 50,
+   "album": "samurai champloo music record impression",
+   "artist": "FORCE OF NATURE",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 51,
+   "album": "Roll The Bones X",
+   "artist": "Shakey Graves",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 52,
+   "album": "Hard Normal Daddy",
+   "artist": "Squarepusher",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 53,
+   "album": "Feedback",
+   "artist": "Jurassic 5",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 54,
+   "album": "Blue Scholars",
+   "artist": "Blue Scholars",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 55,
+   "album": "Jungle Rules",
+   "artist": "French Montana",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 56,
+   "album": "Fine Line",
+   "artist": "Harry Styles",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 57,
+   "album": "How To Be A Human Being",
+   "artist": "Glass Animals",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 58,
+   "album": "A Bath Full of Ecstasy (Remixes)",
+   "artist": "Hot Chip",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 59,
+   "album": "Palookaville",
+   "artist": "Fatboy Slim",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 60,
+   "album": "The Pink Polo EP",
+   "artist": "Masego & Medasin",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 61,
+   "album": "After Hours",
+   "artist": "The Weeknd",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 62,
+   "album": "Touchy Feely",
+   "artist": "Ro James",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 63,
+   "album": "Fuck Around",
+   "artist": "Tink",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 64,
+   "album": "Chixtape 5",
+   "artist": "Tory Lanez",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 65,
+   "album": "ANTI",
+   "artist": "Rihanna",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 66,
+   "album": "We Need Each Other",
+   "artist": "Leo's Sunshipp",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 67,
+   "album": "The Clarence Greenwood Recordings",
+   "artist": "Citizen Cope",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 68,
+   "album": "Tailwinds",
+   "artist": "The Fearless Flyers",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 69,
+   "album": "Songs Of Surrender",
+   "artist": "U2",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 70,
+   "album": "The Best Of 1980 - 1990",
+   "artist": "U2",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 71,
+   "album": "Mystic Drive-Thru",
+   "artist": "Dirty Art Club",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 72,
+   "album": "Slider- Ambient Excursions for Pedal Steel Guitar",
+   "artist": "Bruce Kaphan",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 73,
+   "album": "Heavy Starch",
+   "artist": "Dirty Art Club",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 74,
+   "album": "Determination",
+   "artist": "Tommy Emmanuel",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 75,
+   "album": "Wild Spirit",
+   "artist": "Lowtone Music",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 76,
+   "album": "Peace Blossom Boogy",
+   "artist": "Babe Rainbow",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 77,
+   "album": "Johny Says Stay Cool",
+   "artist": "Babe Rainbow",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 78,
+   "album": "Their Satanic Majesties' Second Request",
+   "artist": "The Brian Jonestown Massacre",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 79,
+   "album": "Rumours (Super Deluxe)",
+   "artist": "Fleetwood Mac",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
    "rank": 80,
+   "album": "Youth",
+   "artist": "Matisyahu",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 81,
+   "album": "Mangaliso",
+   "artist": "Bongeziwe Mabandla",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 82,
+   "album": "Straight No Chaser",
+   "artist": "Thelonious Monk Trio",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 83,
+   "album": "Manhattan Research, Inc.",
+   "artist": "Raymond Scott",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 84,
+   "album": "Mother",
+   "artist": "Cleo Sol",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 85,
+   "album": "Cloud Nine",
+   "artist": "George Harrison",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 86,
+   "album": "Precious Memories: LaVern Baker Sings Gospel",
+   "artist": "LaVern Baker",
+   "plays": 2,
+   "listeners": 1
+  },
+  {
+   "rank": 87,
    "album": "Reggae Instrumental Music",
    "artist": "Reggae Summer, Mellow Reggae & Reggae",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 81,
+   "rank": 88,
    "album": "Nebula Riddim",
    "artist": "Sinky Beatz",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 82,
+   "rank": 89,
    "album": "Tuff Riddims vol.2",
    "artist": "Sinky Beatz",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 83,
+   "rank": 90,
    "album": "Sicily' Box",
    "artist": "Venna, Yussef Dayes & Marco Bernardis",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 84,
+   "rank": 91,
    "album": "Debris",
    "artist": "Dualizm",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 85,
+   "rank": 92,
    "album": "Hippy Skippy Moon Strut / Night of the Wolf",
    "artist": "The Mighty Show Stoppers",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 86,
+   "rank": 93,
    "album": "Instrumental Lofi Beats",
    "artist": "Instrumental Rap Hip Hop, Lo-Fi Beats & Lofi Hip-Hop Beats",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 87,
+   "rank": 94,
    "album": "Endless Summer",
    "artist": "Ihaksi",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 88,
+   "rank": 95,
    "album": "The Future Is Here",
    "artist": "The Mighty Mocambos",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 89,
+   "rank": 96,
    "album": "Pink",
    "artist": "Ihaksi",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 90,
+   "rank": 97,
    "album": "I Wrote A Simple Song",
    "artist": "Billy Preston",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 91,
+   "rank": 98,
    "album": "Petey Wheatstraw- The Devil's Son In Law",
    "artist": "Rudy Ray Moore",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 92,
+   "rank": 99,
    "album": "Diamond Sky",
    "artist": "Ihaksi",
    "plays": 1,
    "listeners": 1
   },
   {
-   "rank": 93,
+   "rank": 100,
    "album": "Fling",
    "artist": "Ihaksi",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 94,
-   "album": "Loose & Juicy",
-   "artist": "Bunky Green",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 95,
-   "album": "Sea Groove",
-   "artist": "Big Boss Man",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 96,
-   "album": "sweetness",
-   "artist": "damaa.beats",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 97,
-   "album": "Journey Through Time",
-   "artist": "The Shaolin Afronauts",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 98,
-   "album": "Walking on Clouds",
-   "artist": "paris91",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 99,
-   "album": "More Sun",
-   "artist": "Ihaksi",
-   "plays": 1,
-   "listeners": 1
-  },
-  {
-   "rank": 100,
-   "album": "Diorama",
-   "artist": "Photogenic 100mm",
    "plays": 1,
    "listeners": 1
   }
  ],
  "dashboards": 3,
- "made": "2026-12-18T16:44:51.602Z",
+ "made": "2026-12-19T15:52:22.372Z",
  "years": [
   2026
  ],
