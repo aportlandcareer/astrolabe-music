@@ -1,0 +1,188 @@
+{
+ "id": "8617032e7576",
+ "name": "Rodrigo y Gabriela",
+ "genres": [
+  "classical",
+  "latin",
+  "world"
+ ],
+ "by": "",
+ "tracks": [
+  {
+   "id": "gMQsvGeCSBg",
+   "title": "True Nature",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "FvDcddPQMCk",
+   "title": "The Eye That Catches The Dream",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "H9H8KhWsGEA",
+   "title": "Egoland",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "Z37Y9gzAQ3g",
+   "title": "Descending To Nowhere",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "TwrDgc_SXOk",
+   "title": "Seeking Unreality",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "zvEMb8GWsqM",
+   "title": "The Ride Of The Mind",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "dZkWT4WFynQ",
+   "title": "Broken Rage",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "Ly2ywtqUYOw",
+   "title": "Finding Myself Leads Me To You",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "CagCokvcdjg",
+   "title": "In Between Thoughts, A New World",
+   "artist": "Rodrigo y Gabriela",
+   "album": "In Between Thoughts...A New World"
+  },
+  {
+   "id": "VbDiHhXLc9Q",
+   "title": "Hanuman",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "E7ve3-jgyFA",
+   "title": "Buster Voodoo",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "bpc75dwZKFE",
+   "title": "Triveni",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "q1NLA6W_rOI",
+   "title": "Logos",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "LudmlrOmU70",
+   "title": "Santo Domingo",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "qKPO7DD1RgM",
+   "title": "Master Maqui",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "Kn0FiKzo_pU",
+   "title": "Savitri",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "M8H9V5FORqY",
+   "title": "Hora Zero",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "tSbdL2Famng",
+   "title": "Chac Mool",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "eHi53WGAI_E",
+   "title": "Atman",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "M4y08hqjK2k",
+   "title": "11:11",
+   "artist": "Rodrigo y Gabriela",
+   "album": "11:11"
+  },
+  {
+   "id": "4xoaHFLQwIg",
+   "title": "Tamacún",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "XtQ8CSn9xn4",
+   "title": "Diablo Rojo",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "T8lB6wmmZTo",
+   "title": "Vikingman",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "DYm9tO4VeuI",
+   "title": "Satori",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "bVtZmqejeJ8",
+   "title": "Ixtapa",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "_3xRVPAdN40",
+   "title": "Stairway to Heaven",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "bCbnfW1mVwE",
+   "title": "Orion",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "3Vod9Tg6tLg",
+   "title": "Juan Loco",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  },
+  {
+   "id": "pb9sbBGIROo",
+   "title": "PPA",
+   "artist": "Rodrigo y Gabriela",
+   "album": "Rodrigo y Gabriela"
+  }
+ ],
+ "count": 29,
+ "at": "2026-12-27T04:37:54.732Z"
+}
